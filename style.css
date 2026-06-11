@@ -1,0 +1,40 @@
+body{
+font-family:Arial,sans-serif;
+margin:0;
+background:#f4f4f4;
+}
+header{
+background:#8b0000;
+color:white;
+text-align:center;
+padding:30px;
+}
+nav{
+background:#222;
+padding:12px;
+text-align:center;
+}
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+}
+.card{
+background:white;
+width:80%;
+margin:20px auto;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,.2);
+}
+.card:hover{
+transform:scale(1.02);
+transition:.3s;
+}
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+}
